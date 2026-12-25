@@ -1,0 +1,11 @@
+{
+  "name": "my-application",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server ."
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
